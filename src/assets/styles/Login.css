@@ -1,0 +1,148 @@
+.body-login{
+    background-color: var(--background-color);
+    align-items: center;
+    justify-items: center;
+    justify-content: center; /* centraliza horizontalmente */
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    
+   
+}
+.Box-Login{
+   
+    background-color: white;
+    margin-top: 2%;
+    margin-bottom: 2%;
+    width: 450px;
+    height: 650px;
+    padding-top: 2%;
+    padding-bottom: 2%;
+    padding-right: 2%;
+    padding-left: 2%;
+    border-radius: 25px;
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.2);
+ 
+}
+
+.Box-Login input{
+    width:100%;
+    border-radius:  2rem;
+}
+.Box-Login input:focus{
+    outline: none;
+  box-shadow: 0 0 5px rgba(46, 125, 50, 0.5);
+}
+.login-button{
+    background-color: var(--background-color);
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    padding-right: 2rem;
+    padding-left: 2rem;
+    border-radius:  2rem;
+    color: white;
+    font-weight: 800;
+    border: none;
+    margin-top: 5%;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+    width: 100%;
+    font-size: 1.1rem;
+    
+}
+.resetButton{
+    border: none;
+    cursor: pointer;
+    margin-top: 5px;
+    background-color: white;
+    text-align: right;
+    font-size: 0.8rem;
+}
+.resetButton:hover{
+    background-color: white;
+}
+/* Override the general hover to keep resetButton background unchanged */
+.Box-Login .resetButton:hover {
+    background-color: white;
+    /* no background change on hover */
+}
+.Box-Login button:hover{
+    background-color: var(--primary-dark); 
+}
+.Box-Login button:active{
+    background-color: var(--primary-dark); 
+    transform: scale(0.97);
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.2);
+}
+.img-logo{
+width: 16rem;
+
+display: block;
+  margin: 0 auto;
+}
+.body-login p{
+    font-family: var( --font-default);
+    padding-top: 10px;
+}
+
+.body-login h1{
+    font-family: var( --font-default);
+    font-weight: 800;
+    text-align: center;
+    font-size: 2rem;
+    color: var(--primary-dark);
+}
+
+/* Estilos para reCAPTCHA */
+.recaptcha-container {
+    display: flex;
+    justify-content: center;
+    margin: 1rem 0;
+    padding: 0.5rem;
+}
+
+.security-warning {
+    background-color: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #b91c1c;
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    text-align: center;
+    margin: 0.5rem 0;
+}
+
+.attempts-warning {
+    background-color: #fffbeb;
+    border: 1px solid #fed7aa;
+    color: #c2410c;
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    text-align: center;
+    margin: 0.5rem 0;
+}
+
+/* Responsividade para reCAPTCHA */
+@media (max-width: 600px) {
+    .Box-Login {
+        width: 90%;
+        height: auto;
+        margin: 1rem;
+        padding: 1.5rem;
+    }
+    
+    .recaptcha-container div {
+        transform: scale(0.8);
+        transform-origin: 0 0;
+    }
+    
+    .security-warning,
+    .attempts-warning {
+        font-size: 0.8rem;
+        padding: 0.5rem;
+    }
+}

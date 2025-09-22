@@ -1,0 +1,320 @@
+.search-container {
+  background: #fff !important;
+}
+
+.search-input {
+  background: #fff !important;
+  color: #222 !important;
+  box-shadow: none !important;
+  border: 1px solid #ddd;
+}
+
+.search-input::placeholder {
+  color: #222 !important;
+  opacity: 1;
+}
+.search-input,
+.search-input::placeholder {
+  color: #222 !important;
+}
+.dropdown-content,
+.dropdown-option,
+.dropdown-option.selected,
+.dropdown-option:hover,
+.dropdown-header,
+.search-input,
+.no-options {
+  color: #222 !important;
+}
+.dropdown-content,
+.dropdown-option,
+.dropdown-option.selected,
+.dropdown-option:hover {
+  background: white !important;
+}
+.searchable-dropdown {
+  position: relative;
+  min-width: 200px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.dropdown-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-height: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.dropdown-header:hover {
+  border-color: #66bb6a;
+  box-shadow: 0 4px 12px rgba(102, 187, 106, 0.15);
+  transform: translateY(-1px);
+}
+
+.dropdown-header:focus {
+  outline: none;
+  border-color: #66bb6a;
+  box-shadow: 0 0 0 3px rgba(102, 187, 106, 0.2);
+}
+
+.dropdown-value {
+  flex: 1;
+  color: #333;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dropdown-arrow {
+  color: #666;
+  font-size: 12px;
+  transition: transform 0.3s ease;
+  margin-left: 12px;
+  font-weight: bold;
+}
+
+.dropdown-arrow.open {
+  transform: rotate(180deg);
+  color: #66bb6a;
+}
+
+.dropdown-content {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: white;
+  border: 1px solid #ddd;
+  border-top: none;
+  border-radius: 0 0 8px 8px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  max-height: 320px;
+  overflow: hidden;
+  animation: slideDown 0.2s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.search-container {
+  padding: 12px;
+  border-bottom: 1px solid #f0f0f0;
+  background: #fafafa;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.search-input:focus {
+  border-color: #66bb6a;
+  box-shadow: 0 0 0 2px rgba(102, 187, 106, 0.1);
+}
+
+.search-input::placeholder {
+  color: #999;
+  font-style: italic;
+}
+
+.options-container {
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.dropdown-option {
+  padding: 12px 16px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #333;
+  transition: all 0.2s ease;
+  border-bottom: 1px solid #f8f8f8;
+  position: relative;
+}
+
+.dropdown-option:last-child {
+  border-bottom: none;
+}
+
+.dropdown-option:hover {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  color: #2c3e50;
+  padding-left: 20px;
+}
+
+.dropdown-option.selected {
+  background: linear-gradient(135deg, #66bb6a 0%, #4caf50 100%);
+  color: white;
+  font-weight: 600;
+  position: relative;
+}
+
+.dropdown-option.selected::before {
+  content: '✓';
+  position: absolute;
+  left: 12px;
+  font-weight: bold;
+}
+
+.dropdown-option.selected {
+  padding-left: 32px;
+}
+
+.dropdown-option.selected:hover {
+  background: linear-gradient(135deg, #4caf50 0%, #388e3c 100%);
+  padding-left: 32px;
+}
+
+.no-options {
+  padding: 20px 16px;
+  text-align: center;
+  color: #999;
+  font-style: italic;
+  font-size: 14px;
+  background: #f9f9f9;
+}
+
+/* Customização da barra de rolagem */
+.options-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.options-container::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.options-container::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #c1c1c1 0%, #a8a8a8 100%);
+  border-radius: 4px;
+  transition: background 0.3s ease;
+}
+
+.options-container::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #a8a8a8 0%, #909090 100%);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .searchable-dropdown {
+    min-width: 150px;
+  }
+  
+  .dropdown-header {
+    padding: 14px 16px;
+  }
+  
+  .dropdown-option {
+    padding: 14px 18px;
+    font-size: 16px;
+  }
+  
+  .dropdown-option.selected {
+    padding-left: 38px;
+  }
+  
+  .search-input {
+    padding: 12px 16px;
+    font-size: 16px;
+  }
+  
+  .dropdown-content {
+    max-height: 280px;
+  }
+  
+  .options-container {
+    max-height: 200px;
+  }
+}
+
+/* Estados de loading/disabled */
+.searchable-dropdown.disabled .dropdown-header {
+  background-color: #f5f5f5;
+  color: #999;
+  cursor: not-allowed;
+  border-color: #e0e0e0;
+}
+
+.searchable-dropdown.disabled .dropdown-header:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.searchable-dropdown.loading .dropdown-arrow::after {
+  content: "⟳";
+  animation: spin 1s linear infinite;
+  color: #66bb6a;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Melhorias de acessibilidade */
+.dropdown-option:focus {
+  outline: 2px solid #66bb6a;
+  outline-offset: -2px;
+}
+
+.search-input:focus {
+  outline: none;
+}
+
+/* Tema escuro - preparado para futuras implementações */
+@media (prefers-color-scheme: dark) {
+  .dropdown-header {
+    background: #2d3748;
+    border-color: #4a5568;
+    color: #e2e8f0;
+  }
+  
+  .dropdown-content {
+    background: #2d3748;
+    border-color: #4a5568;
+  }
+  
+  .search-container {
+    background: #1a202c;
+    border-color: #4a5568;
+  }
+  
+  .search-input {
+    background: #2d3748;
+    border-color: #4a5568;
+    color: #e2e8f0;
+  }
+  
+  .dropdown-option {
+    color: #e2e8f0;
+    border-color: #4a5568;
+  }
+  
+  .dropdown-option:hover {
+    background: #4a5568;
+  }
+}

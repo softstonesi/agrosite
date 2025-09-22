@@ -1,0 +1,25 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+
+:root {
+  --primary-color: #00573E;        /* Verde bandeira */
+  --primary-dark: #1b5e20;
+  --secondary-color: #f1f8e9;
+  --text-color: #ffffff;
+  --background-color: #00694A;
+  --color-box: #e2e2e2;
+  --font-default: 'Roboto', sans-serif;
+  --color-black:#0c0c0c;
+  font-size: 16px;
+  --spacing-small: 0.5rem;
+  --spacing-medium: 1rem;
+  --spacing-large: 2rem;
+
+}
+input {
+  padding: var(--spacing-medium);
+  font-size: 1rem; 
+  
+  border: 1px solid #000000;
+}
